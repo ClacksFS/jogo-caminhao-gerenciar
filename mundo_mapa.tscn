@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ucdaf855tmwv"]
+
+[ext_resource type="Script" uid="uid://56pbifgf1yl0" path="res://mundo_mapa.gd" id="1_tf6i4"]
+
+[node name="MundoMapa" type="Node3D" unique_id=1393034247]
+script = ExtResource("1_tf6i4")

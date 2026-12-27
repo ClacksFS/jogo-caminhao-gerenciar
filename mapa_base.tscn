@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://s6u5eq6qkwfl"]
+
+[ext_resource type="Script" uid="uid://fbcqx6voallg" path="res://camera_mapa.gd" id="1_s5o04"]
+[ext_resource type="PackedScene" uid="uid://esuo25hc6xlq" path="res://mapa_paises.tscn" id="2_3fypd"]
+
+[node name="MapaBase" type="Node2D" unique_id=1662640018]
+
+[node name="Camera" type="Camera2D" parent="." unique_id=883080547]
+position = Vector2(576, 324)
+script = ExtResource("1_s5o04")
+
+[node name="Mapa" parent="." unique_id=2109780274 instance=ExtResource("2_3fypd")]
+position = Vector2(288, 5)

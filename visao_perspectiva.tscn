@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://kxe3gxipeaaa"]
+
+[ext_resource type="Script" uid="uid://qhtk6tclogs3" path="res://mapa_perspectiva.gd" id="1_lrvvm"]
+
+[node name="VisaoPerspectiva" type="Node3D" unique_id=2054221332]
+script = ExtResource("1_lrvvm")

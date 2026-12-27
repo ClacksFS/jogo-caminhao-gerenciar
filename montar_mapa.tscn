@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dr4jtcrtnx8qg"]
+
+[ext_resource type="Script" uid="uid://c6m81c5i1wfe7" path="res://montar_mapa.gd" id="1_glh2b"]
+
+[node name="MontarMapa" type="Node2D" unique_id=2018339131]
+script = ExtResource("1_glh2b")
